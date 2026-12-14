@@ -1,2 +1,0 @@
-Welcome to Git Version Control.
-This is my first Git practical.
